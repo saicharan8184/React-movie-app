@@ -1,0 +1,19 @@
+import React from 'react'
+
+const Search = (props) => {
+  return (
+    <div className='search'>
+        <div>
+            <img src="search.svg" alt="search svg" />
+            <input 
+              type="text" 
+              placeholder="Search movies..." 
+              value={props.searchTerm}
+              onChange={(e) => props.setSearchTerm(e.target.value)}
+            />
+        </div>
+    </div>
+  )
+}
+
+export default Search
